@@ -21,10 +21,6 @@
 
 Roam is a complete Airbnb-style mobile app for iOS and Android where guests skip the filters and dropdowns entirely. Users type what they actually want, like a quiet cabin with a hot tub that allows dogs and costs under $300 a night, and natural-language search returns matching stays. Each property also has a chat that answers questions such as "can I bring my pet?" directly from that stay's own policies, so every reply is grounded in real source content.
 
-Beyond the app itself, the project teaches a structured agentic engineering workflow: turning an idea into a build plan a coding agent can execute, building feature by feature without losing control of the codebase, and connecting real systems for auth, content, analytics and AI. The same process applies to startup apps, client projects, marketplaces and SaaS products.
-
-If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
-
 
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>

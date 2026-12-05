@@ -69,13 +69,6 @@ Make sure you have the following installed on your machine:
 - [Node.js](https://nodejs.org/en)
 - [npm](https://www.npmjs.com/) (Node Package Manager)
 
-**Cloning the Repository**
-
-```bash
-git clone https://github.com/jsmastery-pro/airbnb-clone.git
-cd airbnb-clone
-```
-
 **Installation**
 
 Install the project dependencies using npm:
@@ -107,7 +100,7 @@ SANITY_CONTEXT_KB_URL=
 TYPESAFE_AI_API_KEY=
 ```
 
-Replace the placeholder values with your real credentials. You can get these by signing up at: [**Clerk**](https://jsm.dev/roam-clerk), [**Sanity**](https://jsm.dev/roam-sanity), [**PostHog**](https://jsm.dev/roam-posthog).
+
 
 **Running the Project**
 
